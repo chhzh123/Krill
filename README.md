@@ -1,3 +1,5 @@
+
+
 Krill: An Efficient Concurrent Graph Processing System
 ======================
 
@@ -25,7 +27,7 @@ Inspired by Google's [protocol buffer](https://developers.google.com/protocol-bu
 For example, in BFS, you need a `parent` array to store the parents of each vertex, then you can declare your property buffer as below:
 ```csharp
 property BFS {
-    int Parent = -1;
+    int Parents = -1;
 }
 ```
 
